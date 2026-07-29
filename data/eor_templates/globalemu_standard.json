@@ -1,0 +1,45 @@
+{
+  "name": "globalemu_standard",
+  "label": "Globalemu standard-inspired",
+  "params": [
+    0.05,
+    16.5,
+    1.0,
+    0.066,
+    1.5,
+    1.0,
+    50.0
+  ],
+  "role": "fiducial",
+  "provenance": "Cohen et al. (2017) standard-inspired atomic-cooling realization; the seven-parameter power-law SED is not an exact reproduction of the historical hard SED.",
+  "model_family": "globalemu_T_release",
+  "parameter_order": [
+    "fstar",
+    "Vc_km_s",
+    "fX",
+    "tau_CMB",
+    "alpha",
+    "nu_min_keV",
+    "R_mfp_Mpc"
+  ],
+  "globalemu_logs": [
+    0,
+    1,
+    2
+  ],
+  "globalemu_base_dir": "external/GlobalEMU/T_release",
+  "trough_frequency_mhz": 73.6,
+  "trough_depth_mK": -149.72281788759517,
+  "T21_50_mK": -8.19394824553361,
+  "T21_100_mK": -20.04246816919789,
+  "recovery_from_trough_at_50_mK": 141.52886964206155,
+  "recovery_from_trough_at_100_mK": 129.68034971839728,
+  "frequency_min_mhz": 50.0,
+  "frequency_max_mhz": 100.0,
+  "frequency_step_mhz": 0.04999999999999716,
+  "temperature_source_unit": "mK",
+  "temperature_injection_unit": "K",
+  "npz": "data/eor_templates/globalemu_standard.npz",
+  "csv": "data/eor_templates/globalemu_standard.csv",
+  "json": "data/eor_templates/globalemu_standard.json"
+}

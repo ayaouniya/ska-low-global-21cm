@@ -1,0 +1,17 @@
+{
+  "n_realisations": 10000,
+  "seed_start": 50001,
+  "one_sided_amplitude_constraint": true,
+  "maximum_snr_thresholds": {
+    "global_95pct": 2.7387941021332467,
+    "global_99pct": 3.3201592453708018,
+    "global_99.9pct": 3.8879566204388785
+  },
+  "maximum_delta_chi2_thresholds": {
+    "global_95pct": 7.500993142812455,
+    "global_99pct": 11.02345744464082,
+    "global_99.9pct": 15.1162088880644
+  },
+  "mean_maximum_snr": 1.5690515273296703,
+  "std_maximum_snr": 0.6633727570722464
+}

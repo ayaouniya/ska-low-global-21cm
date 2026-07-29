@@ -1,0 +1,45 @@
+{
+  "name": "globalemu_moderate",
+  "label": "Globalemu moderate",
+  "params": [
+    0.01,
+    10.0,
+    5.0,
+    0.055,
+    1.5,
+    1.0,
+    30.0
+  ],
+  "role": "moderate_absorption",
+  "provenance": "Interior Globalemu parameter-space benchmark selected for an approximately 100 mK in-band trough.",
+  "model_family": "globalemu_T_release",
+  "parameter_order": [
+    "fstar",
+    "Vc_km_s",
+    "fX",
+    "tau_CMB",
+    "alpha",
+    "nu_min_keV",
+    "R_mfp_Mpc"
+  ],
+  "globalemu_logs": [
+    0,
+    1,
+    2
+  ],
+  "globalemu_base_dir": "external/GlobalEMU/T_release",
+  "trough_frequency_mhz": 77.6,
+  "trough_depth_mK": -100.02231640239712,
+  "T21_50_mK": -5.0052018691692775,
+  "T21_100_mK": -17.131514559943863,
+  "recovery_from_trough_at_50_mK": 95.01711453322784,
+  "recovery_from_trough_at_100_mK": 82.89080184245326,
+  "frequency_min_mhz": 50.0,
+  "frequency_max_mhz": 100.0,
+  "frequency_step_mhz": 0.04999999999999716,
+  "temperature_source_unit": "mK",
+  "temperature_injection_unit": "K",
+  "npz": "data/eor_templates/globalemu_moderate.npz",
+  "csv": "data/eor_templates/globalemu_moderate.csv",
+  "json": "data/eor_templates/globalemu_moderate.json"
+}

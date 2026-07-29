@@ -1,0 +1,64 @@
+{
+  "schema": "physical_beam_mismatch_analysis_v1",
+  "created_utc": "2026-07-28T10:19:30+00:00",
+  "truth_root": "work/physical_beam_truth",
+  "result_root": "work/physical_beam_mismatch",
+  "template": "data/eor_templates/globalemu_standard.npz",
+  "template_name": "globalemu_standard",
+  "scenarios": [
+    "NOMINAL",
+    "GAUSSIAN_NOMINAL",
+    "TAPER_CHROM_Q3eM08",
+    "TAPER_CHROM_Q6eM08",
+    "TAPER_STATIC_Q1eM07",
+    "TAPER_CHROM_Q1eM07",
+    "TAPER_STATIC_Q1eM06",
+    "TAPER_CHROM_Q1eM06",
+    "POINT_STATIC_NS_M1eM04",
+    "POINT_CHROM_EW_M1eM04",
+    "POINT_STATIC_NS_P1eM04",
+    "POINT_CHROM_EW_P1eM04",
+    "POINT_STATIC_NS_P1eM03",
+    "POINT_CHROM_EW_P1eM02",
+    "GAUSS_WIDTH_STATIC_M1eM04",
+    "GAUSS_WIDTH_CHROM_M1eM04",
+    "GAUSS_WIDTH_STATIC_M1eM05",
+    "GAUSS_WIDTH_CHROM_M1eM05",
+    "GAUSS_WIDTH_STATIC_M1eM06",
+    "GAUSS_WIDTH_CHROM_M1eM06",
+    "GAUSS_WIDTH_CHROM_M1eM07",
+    "GAUSS_WIDTH_STATIC_P1eM04",
+    "GAUSS_WIDTH_CHROM_P1eM04",
+    "GAUSS_XY_WIDTH_1eM06",
+    "GAUSS_XY_WIDTH_1eM05",
+    "GAUSS_XY_WIDTH_1eM04",
+    "XY_ORIENT_RMS1eM04",
+    "XY_ORIENT_RMS3eM04",
+    "XY_ORIENT_RMS1eM03"
+  ],
+  "analyses": [
+    "M0-G",
+    "M1-G",
+    "M0-P",
+    "M0-L8-P",
+    "M0-T-P"
+  ],
+  "branches": [
+    "FG-ONLY-A0",
+    "FULL-BEAM-A1",
+    "FG-MISMATCH-ONLY-A1",
+    "SIGNAL-TRANSFER-ONLY-A1"
+  ],
+  "interpretation": {
+    "NOMINAL_reference": "frozen numerical SKA element pattern",
+    "GAUSSIAN_NOMINAL_reference": "auxiliary 90 deg Gaussian at 75 MHz",
+    "compression": "all truth visibilities projected with the frozen numerical nominal kernel",
+    "noise": "deterministic bias plus exact Gaussian expected coverage; no noisy visibilities saved"
+  },
+  "outputs": {
+    "runs": "work/physical_beam_mismatch/d2_physical_beam_mismatch_runs.csv",
+    "tolerances": "work/physical_beam_mismatch/d2_physical_beam_tolerances.csv",
+    "figure": "work/physical_beam_mismatch/d2_physical_beam_mismatch.png",
+    "report": "work/physical_beam_mismatch/d2_physical_beam_method_and_results.md"
+  }
+}

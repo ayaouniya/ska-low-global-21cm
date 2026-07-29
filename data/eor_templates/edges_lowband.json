@@ -1,0 +1,31 @@
+{
+  "name": "edges_lowband",
+  "label": "EDGES Low-Band",
+  "role": "phenomenological_reference",
+  "amplitude_mK": -520.0,
+  "centre_mhz": 78.3,
+  "fwhm_mhz": 20.7,
+  "tau_flat": 7.0,
+  "provenance": "Bowman et al. (2018) flattened-Gaussian best-fit profile; not a Globalemu model.",
+  "model_family": "flattened_gaussian",
+  "parameters": {
+    "amplitude_mK": -520.0,
+    "centre_mhz": 78.3,
+    "fwhm_mhz": 20.7,
+    "tau_flat": 7.0
+  },
+  "trough_frequency_mhz": 78.3,
+  "trough_depth_mK": -520.0,
+  "T21_50_mK": -0.00011191486044924302,
+  "T21_100_mK": -0.1394239596965241,
+  "recovery_from_trough_at_50_mK": 519.9998880851396,
+  "recovery_from_trough_at_100_mK": 519.8605760403035,
+  "frequency_min_mhz": 50.0,
+  "frequency_max_mhz": 100.0,
+  "frequency_step_mhz": 0.04999999999999716,
+  "temperature_source_unit": "mK",
+  "temperature_injection_unit": "K",
+  "npz": "data/eor_templates/edges_lowband.npz",
+  "csv": "data/eor_templates/edges_lowband.csv",
+  "json": "data/eor_templates/edges_lowband.json"
+}

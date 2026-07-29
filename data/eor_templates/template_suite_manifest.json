@@ -1,0 +1,191 @@
+{
+  "created_utc": "2026-07-26T08:54:54+00:00",
+  "suite_version": "matched_validation_v3",
+  "script": "code/scripts/build_eor_template_suite_v3.py",
+  "frequency_grid_mhz": {
+    "min": 50.0,
+    "max": 100.0,
+    "step": 0.05,
+    "n": 1001
+  },
+  "analysis_band_mhz": [
+    50.0,
+    100.0
+  ],
+  "unit_contract": "Globalemu mK -> divide by 1000 -> injected K",
+  "template_order": [
+    "edges_lowband",
+    "globalemu_standard",
+    "globalemu_moderate",
+    "globalemu_shallow"
+  ],
+  "templates": [
+    {
+      "name": "edges_lowband",
+      "label": "EDGES Low-Band",
+      "role": "phenomenological_reference",
+      "amplitude_mK": -520.0,
+      "centre_mhz": 78.3,
+      "fwhm_mhz": 20.7,
+      "tau_flat": 7.0,
+      "provenance": "Bowman et al. (2018) flattened-Gaussian best-fit profile; not a Globalemu model.",
+      "model_family": "flattened_gaussian",
+      "parameters": {
+        "amplitude_mK": -520.0,
+        "centre_mhz": 78.3,
+        "fwhm_mhz": 20.7,
+        "tau_flat": 7.0
+      },
+      "trough_frequency_mhz": 78.3,
+      "trough_depth_mK": -520.0,
+      "T21_50_mK": -0.00011191486044924302,
+      "T21_100_mK": -0.1394239596965241,
+      "recovery_from_trough_at_50_mK": 519.9998880851396,
+      "recovery_from_trough_at_100_mK": 519.8605760403035,
+      "frequency_min_mhz": 50.0,
+      "frequency_max_mhz": 100.0,
+      "frequency_step_mhz": 0.04999999999999716,
+      "temperature_source_unit": "mK",
+      "temperature_injection_unit": "K",
+      "npz": "edges_lowband.npz",
+      "csv": "edges_lowband.csv",
+      "json": "edges_lowband.json"
+    },
+    {
+      "name": "globalemu_standard",
+      "label": "Globalemu standard-inspired",
+      "params": [
+        0.05,
+        16.5,
+        1.0,
+        0.066,
+        1.5,
+        1.0,
+        50.0
+      ],
+      "role": "fiducial",
+      "provenance": "Cohen et al. (2017) standard-inspired atomic-cooling realization; the seven-parameter power-law SED is not an exact reproduction of the historical hard SED.",
+      "model_family": "globalemu_T_release",
+      "parameter_order": [
+        "fstar",
+        "Vc_km_s",
+        "fX",
+        "tau_CMB",
+        "alpha",
+        "nu_min_keV",
+        "R_mfp_Mpc"
+      ],
+      "globalemu_logs": [
+        0,
+        1,
+        2
+      ],
+      "globalemu_base_dir": "external/GlobalEMU/T_release",
+      "trough_frequency_mhz": 73.6,
+      "trough_depth_mK": -149.72281788759517,
+      "T21_50_mK": -8.19394824553361,
+      "T21_100_mK": -20.04246816919789,
+      "recovery_from_trough_at_50_mK": 141.52886964206155,
+      "recovery_from_trough_at_100_mK": 129.68034971839728,
+      "frequency_min_mhz": 50.0,
+      "frequency_max_mhz": 100.0,
+      "frequency_step_mhz": 0.04999999999999716,
+      "temperature_source_unit": "mK",
+      "temperature_injection_unit": "K",
+      "npz": "globalemu_standard.npz",
+      "csv": "globalemu_standard.csv",
+      "json": "globalemu_standard.json"
+    },
+    {
+      "name": "globalemu_moderate",
+      "label": "Globalemu moderate",
+      "params": [
+        0.01,
+        10.0,
+        5.0,
+        0.055,
+        1.5,
+        1.0,
+        30.0
+      ],
+      "role": "moderate_absorption",
+      "provenance": "Interior Globalemu parameter-space benchmark selected for an approximately 100 mK in-band trough.",
+      "model_family": "globalemu_T_release",
+      "parameter_order": [
+        "fstar",
+        "Vc_km_s",
+        "fX",
+        "tau_CMB",
+        "alpha",
+        "nu_min_keV",
+        "R_mfp_Mpc"
+      ],
+      "globalemu_logs": [
+        0,
+        1,
+        2
+      ],
+      "globalemu_base_dir": "external/GlobalEMU/T_release",
+      "trough_frequency_mhz": 77.6,
+      "trough_depth_mK": -100.02231640239712,
+      "T21_50_mK": -5.0052018691692775,
+      "T21_100_mK": -17.131514559943863,
+      "recovery_from_trough_at_50_mK": 95.01711453322784,
+      "recovery_from_trough_at_100_mK": 82.89080184245326,
+      "frequency_min_mhz": 50.0,
+      "frequency_max_mhz": 100.0,
+      "frequency_step_mhz": 0.04999999999999716,
+      "temperature_source_unit": "mK",
+      "temperature_injection_unit": "K",
+      "npz": "globalemu_moderate.npz",
+      "csv": "globalemu_moderate.csv",
+      "json": "globalemu_moderate.json"
+    },
+    {
+      "name": "globalemu_shallow",
+      "label": "Globalemu shallow",
+      "params": [
+        0.1,
+        50.0,
+        10.0,
+        0.055,
+        1.5,
+        0.2,
+        30.0
+      ],
+      "role": "shallow_absorption",
+      "provenance": "Interior Globalemu parameter-space benchmark selected for an approximately 50 mK in-band trough.",
+      "model_family": "globalemu_T_release",
+      "parameter_order": [
+        "fstar",
+        "Vc_km_s",
+        "fX",
+        "tau_CMB",
+        "alpha",
+        "nu_min_keV",
+        "R_mfp_Mpc"
+      ],
+      "globalemu_logs": [
+        0,
+        1,
+        2
+      ],
+      "globalemu_base_dir": "external/GlobalEMU/T_release",
+      "trough_frequency_mhz": 79.8,
+      "trough_depth_mK": -51.046328038828555,
+      "T21_50_mK": -2.7625623690235965,
+      "T21_100_mK": 15.676176865035428,
+      "recovery_from_trough_at_50_mK": 48.28376566980496,
+      "recovery_from_trough_at_100_mK": 66.72250490386398,
+      "frequency_min_mhz": 50.0,
+      "frequency_max_mhz": 100.0,
+      "frequency_step_mhz": 0.04999999999999716,
+      "temperature_source_unit": "mK",
+      "temperature_injection_unit": "K",
+      "npz": "globalemu_shallow.npz",
+      "csv": "globalemu_shallow.csv",
+      "json": "globalemu_shallow.json"
+    }
+  ],
+  "summary_csv": "template_suite_summary.csv"
+}

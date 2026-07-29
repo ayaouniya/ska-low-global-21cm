@@ -1,0 +1,45 @@
+{
+  "name": "globalemu_shallow",
+  "label": "Globalemu shallow",
+  "params": [
+    0.1,
+    50.0,
+    10.0,
+    0.055,
+    1.5,
+    0.2,
+    30.0
+  ],
+  "role": "shallow_absorption",
+  "provenance": "Interior Globalemu parameter-space benchmark selected for an approximately 50 mK in-band trough.",
+  "model_family": "globalemu_T_release",
+  "parameter_order": [
+    "fstar",
+    "Vc_km_s",
+    "fX",
+    "tau_CMB",
+    "alpha",
+    "nu_min_keV",
+    "R_mfp_Mpc"
+  ],
+  "globalemu_logs": [
+    0,
+    1,
+    2
+  ],
+  "globalemu_base_dir": "external/GlobalEMU/T_release",
+  "trough_frequency_mhz": 79.8,
+  "trough_depth_mK": -51.046328038828555,
+  "T21_50_mK": -2.7625623690235965,
+  "T21_100_mK": 15.676176865035428,
+  "recovery_from_trough_at_50_mK": 48.28376566980496,
+  "recovery_from_trough_at_100_mK": 66.72250490386398,
+  "frequency_min_mhz": 50.0,
+  "frequency_max_mhz": 100.0,
+  "frequency_step_mhz": 0.04999999999999716,
+  "temperature_source_unit": "mK",
+  "temperature_injection_unit": "K",
+  "npz": "data/eor_templates/globalemu_shallow.npz",
+  "csv": "data/eor_templates/globalemu_shallow.csv",
+  "json": "data/eor_templates/globalemu_shallow.json"
+}

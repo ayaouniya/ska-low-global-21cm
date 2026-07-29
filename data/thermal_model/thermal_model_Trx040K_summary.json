@@ -1,0 +1,16 @@
+{
+  "thermal_npz": "data/thermal_model/thermal_model_Trx040K.npz",
+  "thermal_csv": "data/thermal_model/thermal_model_Trx040K_time_mean.csv",
+  "freq_mhz_min": 50.0,
+  "freq_mhz_max": 100.0,
+  "nt": 360,
+  "nf": 51,
+  "t_rx_k": 40.0,
+  "aeff_m2": 3.19671630859375,
+  "t_ant_k_min": 770.1514955043313,
+  "t_ant_k_max": 9796.93008551394,
+  "t_sys_k_min": 810.1514955043313,
+  "t_sys_k_max": 9836.93008551394,
+  "sigma_pol_jy_min": 31.941462776086986,
+  "sigma_pol_jy_max": 387.83602560878546
+}

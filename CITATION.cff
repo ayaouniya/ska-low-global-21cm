@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper."
+title: "SKA-Low Global 21-cm Analysis"
+type: software
+version: 1.0.0
+date-released: 2026-07-29
+authors:
+  - family-names: Zhao
+    given-names: Feiyu
+  - family-names: Yang
+    given-names: Yanbin
+  - family-names: Guo
+    given-names: Quan
+  - family-names: Zheng
+    given-names: Qian
+    orcid: "https://orcid.org/0000-0001-5345-6050"
+  - family-names: Wu
+    given-names: Xiang-ping
+keywords:
+  - global 21-cm signal
+  - SKA-Low
+  - short-spacing interferometry
+  - radio interferometry
+

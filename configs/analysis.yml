@@ -1,0 +1,61 @@
+program:
+  version: 1.0.0
+
+observation:
+  frequency_start_mhz: 50
+  frequency_stop_mhz: 100
+  channel_width_mhz: 1
+  start_utc: "2025-08-01 00:00:00"
+  time_samples: 360
+  integration_time_s: 240
+  correlations: [XX, YY]
+  science_products: cross_correlations_only
+
+array:
+  antennas: 256
+  station_model: ../data/telescope
+  element_pattern: SKALA_4.1
+
+sky:
+  model: GSM2016
+  frame: equatorial
+  nside: 256
+  unit: TRJ
+  interpolation: pchip
+  include_cmb: false
+  negative_pixels: clip_to_zero
+
+compression:
+  baseline_limit_rho: 1.0
+  reference_sky_temperature_k: 1.0
+  copolarisations_separate: true
+
+thermal_noise:
+  receiver_temperature_k: 40
+  collecting_area_per_antenna_m2: 3.1967
+  channel_width_hz: 1000000
+  integration_time_s: 240
+  model_file: ../data/thermal_model/thermal_model_Trx040K.npz
+
+foreground_fit:
+  pivot_frequency_mhz: 75
+  reference_model: M0
+  reference_coefficient_granularity: G
+
+chromatic_beam_tests:
+  normalised_frequency: "(nu_MHz - 75) / 25"
+  pointing_and_width_scaling: x
+  voltage_taper_scaling: x^2
+  orientation_seed_x: 31415
+  orientation_seed_y: 27182
+  sky_nside: 64
+
+monte_carlo:
+  default_seed_start: 1001
+  matched_realisations: 10000
+  globalemu_population_seed: 20260717
+  globalemu_bank_size: 100
+  globalemu_holdout_size: 200
+  accepted_trough_frequency_mhz: [55, 90]
+  accepted_trough_depth_mk: [30, 300]
+

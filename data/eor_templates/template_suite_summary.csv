@@ -1,0 +1,5 @@
+name,label,model_family,role,trough_frequency_mhz,trough_depth_mK,T21_50_mK,T21_100_mK,recovery_from_trough_at_50_mK,recovery_from_trough_at_100_mK,npz
+edges_lowband,EDGES Low-Band,flattened_gaussian,phenomenological_reference,78.3,-520.0,-0.00011191486044924302,-0.1394239596965241,519.9998880851396,519.8605760403035,data/eor_templates/edges_lowband.npz
+globalemu_standard,Globalemu standard-inspired,globalemu_T_release,fiducial,73.6,-149.72281788759517,-8.19394824553361,-20.04246816919789,141.52886964206155,129.68034971839728,data/eor_templates/globalemu_standard.npz
+globalemu_moderate,Globalemu moderate,globalemu_T_release,moderate_absorption,77.6,-100.02231640239712,-5.0052018691692775,-17.131514559943863,95.01711453322784,82.89080184245326,data/eor_templates/globalemu_moderate.npz
+globalemu_shallow,Globalemu shallow,globalemu_T_release,shallow_absorption,79.8,-51.046328038828555,-2.7625623690235965,15.676176865035428,48.28376566980496,66.72250490386398,data/eor_templates/globalemu_shallow.npz
