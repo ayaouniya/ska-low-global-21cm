@@ -31,7 +31,10 @@ import numpy as np
 try:
     import oskar  # type: ignore
 except Exception as exc:  # pragma: no cover
-    raise SystemExit(f"[ERROR] import oskar failed: {exc}")
+    oskar = None  # type: ignore
+    _OSKAR_IMPORT_ERROR: Exception | None = exc
+else:
+    _OSKAR_IMPORT_ERROR = None
 
 
 EDGES_A_K = 0.5
@@ -57,7 +60,16 @@ def _safe_attr(x):
         return x
 
 
+def _require_oskar() -> None:
+    if oskar is None:
+        raise ModuleNotFoundError(
+            "The OSKAR Python bindings are required to read .vis files. "
+            "Install OSKAR separately from an official OSKAR release."
+        ) from _OSKAR_IMPORT_ERROR
+
+
 def _hdr_and_handle(vis_path: str):
+    _require_oskar()
     r = oskar.VisHeader.read(str(vis_path))
     if isinstance(r, tuple) and len(r) == 2:
         return r[0], r[1]

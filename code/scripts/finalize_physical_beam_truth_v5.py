@@ -6,17 +6,12 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
-import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from program_paths import PROGRAM_ROOT, WORK_ROOT
-
-
-if str(PROJECT_ROOT / "scripts") not in sys.path:
-    sys.path.insert(0, str(PROJECT_ROOT / "scripts"))
+from program_paths import WORK_ROOT
 
 from run_physical_beam_mismatch_truth_v5 import (  # noqa: E402
     chunk_is_complete,
