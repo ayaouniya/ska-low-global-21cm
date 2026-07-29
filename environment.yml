@@ -13,7 +13,3 @@ dependencies:
   - requests=2.32
   - pillow=10.4
   - pytest=9.0
-  - pip
-  - pip:
-      - oskarpy==0.2.5
-

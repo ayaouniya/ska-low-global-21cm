@@ -45,8 +45,6 @@ from program_paths import (
 VIS_TOOLS = SUPPORT_DIR
 if str(VIS_TOOLS) not in sys.path:
     sys.path.insert(0, str(VIS_TOOLS))
-if str(PROJECT_ROOT / "scripts") not in sys.path:
-    sys.path.insert(0, str(PROJECT_ROOT / "scripts"))
 
 import vis_reduction as vr  # noqa: E402
 from reduce_with_eor_thermal_noise import load_thermal_sigma_jy  # noqa: E402
@@ -868,7 +866,7 @@ def manager(args: argparse.Namespace) -> None:
             handle = log_path.open("w", encoding="utf-8")
             process = subprocess.Popen(
                 command,
-                cwd=PROJECT_ROOT,
+                cwd=PROGRAM_ROOT,
                 stdout=handle,
                 stderr=subprocess.STDOUT,
                 env={**os.environ, "CUDA_VISIBLE_DEVICES": str(gpu)},

@@ -19,6 +19,8 @@ products are not included.
 ## Environment
 
 The analysis used Python 3.12 and OSKAR 2.11.1.
+OSKAR is needed only to regenerate visibility products and must be installed
+separately from an [official OSKAR release](https://github.com/OxfordSKA/OSKAR/releases).
 
 ```bash
 conda env create -f environment.yml
