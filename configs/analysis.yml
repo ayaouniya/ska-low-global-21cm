@@ -4,10 +4,11 @@ program:
 observation:
   frequency_start_mhz: 50
   frequency_stop_mhz: 100
-  channel_width_mhz: 1
+  channel_spacing_mhz: 1
+  simulated_channel_bandwidth_mhz: 0
   start_utc: "2025-08-01 00:00:00"
   time_samples: 360
-  integration_time_s: 240
+  time_cadence_s: 240
   correlations: [XX, YY]
   science_products: cross_correlations_only
 
@@ -33,7 +34,7 @@ compression:
 thermal_noise:
   receiver_temperature_k: 40
   collecting_area_per_antenna_m2: 3.1967
-  channel_width_hz: 1000000
+  bandwidth_hz: 1000000
   integration_time_s: 240
   model_file: ../data/thermal_model/thermal_model_Trx040K.npz
 
@@ -58,4 +59,3 @@ monte_carlo:
   globalemu_holdout_size: 200
   accepted_trough_frequency_mhz: [55, 90]
   accepted_trough_depth_mk: [30, 300]
-

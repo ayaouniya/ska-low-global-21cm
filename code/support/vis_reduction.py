@@ -599,7 +599,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
     ap.add_argument("--tag", default="", help="Output directory tag")
     ap.add_argument("--rho-max", type=float, default=1.0)
     ap.add_argument("--fmin-mhz", type=float, default=50.0)
-    ap.add_argument("--fmax-mhz", type=float, default=95.0)
+    ap.add_argument("--fmax-mhz", type=float, default=100.0)
     ap.add_argument("--kernel-amp-rel-thresh", type=float, default=1e-6)
     ap.add_argument("--time-clip-sigma", type=float, default=3.0)
     ap.add_argument("--time-min-points", type=int, default=8)

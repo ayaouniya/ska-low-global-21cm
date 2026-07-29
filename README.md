@@ -31,6 +31,10 @@ python -m pytest -q
 Alternatively, install the Python dependencies with
 `python -m pip install -r requirements.txt`.
 
+The included signal products can be used directly. Regenerating the
+Globalemu template suite and population requires a separate environment
+installed from `requirements-globalemu.txt`.
+
 ## Example
 
 ```bash
